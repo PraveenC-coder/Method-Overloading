@@ -1,0 +1,16 @@
+package methodoverloading;
+
+public class Sequence {
+	void learn(int a,String s) {
+		System.out.println("chicken rice");
+	}
+	void learn(String s,int a) {
+		System.out.println("biriyani");
+	}
+	public static void main(String[]args) {
+		Sequence s1=new Sequence();
+		s1.learn(23,"praveen");
+		s1.learn("efwf", 3450);
+	}
+
+}
