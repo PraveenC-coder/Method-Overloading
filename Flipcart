@@ -1,0 +1,23 @@
+package methodoverloading;
+
+public class Filpcart {
+	void payment() {
+		System.out.println("COD");
+	}
+	void payment(long card) {
+		System.out.println("CARD");
+	}
+	void payment(String upi) {
+		System.out.println("UPI");
+	}
+	void payment(String username,String password) {
+		System.out.println("NETBANKING");
+	}
+	public static void main (String[]args) {
+		Filpcart f1=new Filpcart();
+		f1.payment();
+		f1.payment("upi");
+		f1.payment(54465676786976569l);
+		f1.payment("praveen", "praveen");
+	}
+}
