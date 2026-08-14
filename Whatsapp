@@ -1,0 +1,38 @@
+package methodoverloading;
+
+public class Whatsapp {
+	String name;
+	int id;
+	String qualification;
+	int age;
+	
+	 Whatsapp(String name,int id){
+		 this.name=name;
+		 this.id=id;
+	}
+	 Whatsapp(String name,int id,String qualification,int age){
+		 this(name,id);
+		 this.qualification=qualification;
+		 this.age=age;
+	 }
+	 void play(int id,String name) {
+		 System.out.println(name);
+		 System.out.println(id);
+}
+	 void play(String qualification,int age) {
+		 System.out.println(qualification);
+		 System.out.println(age);
+	 }
+	 
+	public static void main (String[] args) {
+		Whatsapp w1=new Whatsapp("praveen",101);
+		w1.play("praveen",101);
+		 System.out.println("________________________________");
+
+		
+		Whatsapp w2=new Whatsapp("sanjay",102,"be",19);
+		w2.play("sanjay",102);
+		w2.play("BE", 19);
+		}
+	}
+
