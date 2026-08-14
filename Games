@@ -1,0 +1,22 @@
+package methodoverloading;
+
+public class Length {
+	
+		void play(int a) {
+			System.out.println("free fire");
+		}
+		void play(int a,int b) {
+			System.out.println("pubg");
+		}
+		void play(int a,int b,int c) {
+			System.out.println("candy crush");
+		}
+
+	public static void main(String [] args) {
+		Length l1=new Length();
+		l1.play(10,2,4);
+		l1.play(70,44);
+		l1.play(45);
+	}
+
+}
